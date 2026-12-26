@@ -9,6 +9,7 @@ import {
   UtensilsCrossed,
   WavesLadder,
   LandPlot,
+  WashingMachine,
 } from "lucide-react";
 
 export const amenities = [
@@ -20,6 +21,7 @@ export const amenities = [
   { icon: Car, label: "amenities.parking" },
   { icon: PawPrint, label: "amenities.petFriendly" },
   { icon: UtensilsCrossed, label: "amenities.kitchen" },
+  { icon: WashingMachine, label: "amenities.washerDryer" },
   { icon: WavesLadder, label: "amenities.jacuzzi" },
   { icon: LandPlot, label: "amenities.pickle" },
 ];
